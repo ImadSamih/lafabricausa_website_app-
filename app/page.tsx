@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { Banknote, ChevronRight, Clock, Dumbbell, Leaf, ShieldCheck, ShoppingBag } from 'lucide-react'
+import StoreRedirect from "@/components/StoreRedirect";
 import { PhoneMock } from '@/components/phone-mock'
 import { SiteFooter, SiteHeader } from '@/components/site-chrome'
 
@@ -45,6 +46,7 @@ const steps = [
 export default function Page() {
   return (
     <>
+      <StoreRedirect />
       <a className="skip-link" href="#main">
         Skip to content
       </a>
